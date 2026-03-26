@@ -1,0 +1,4 @@
+(executable
+ (name main)
+ (public_name claude-autoresponder)
+ (libraries claude_autoresponder eio_main mirage-crypto-rng.unix cmdliner logs logs.cli logs.fmt fmt fmt.cli fmt.tty))

@@ -1,0 +1,28 @@
+{
+  "imap": {
+    "host": "imap.gmail.com",
+    "port": 993,
+    "username": "claude@example.com",
+    "password": "app-password-here",
+    "mailbox": "INBOX",
+    "poll_interval_s": 30.0
+  },
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 465,
+    "username": "claude@example.com",
+    "password": "app-password-here"
+  },
+  "claude": {
+    "docker_image": "bot",
+    "work_dir": "/home/mtelvers/bot",
+    "claude_dir": "/home/mtelvers/.claude",
+    "docker_args": [],
+    "extra_args": []
+  },
+  "hmac_secret": "CHANGE-ME-to-a-random-secret-string",
+  "allowed_senders": [
+    "admin@example.com"
+  ],
+  "reply_from": "claude@example.com"
+}

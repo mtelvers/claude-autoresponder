@@ -1,0 +1,4 @@
+(library
+ (name claude_autoresponder)
+ (libraries eio eio.unix eio_main tls-eio ca-certs mirage-crypto-rng.unix
+            imapd.envelope imapd.types digestif uuidm yojson base64 logs fmt))
